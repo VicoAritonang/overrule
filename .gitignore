@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+*.pem
+.deploy/*
+!.deploy/*.sh
+node_modules/
+.next/
+.vercel/
+*.exe
+*.log
+e2e/shots/
+e2e/prod/
+e2e/video/
+e2e/*.log
+/e2e
+/submission
